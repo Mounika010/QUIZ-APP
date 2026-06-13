@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- HOME SCREEN -->
+    <div id="homeScreen">
+        <h1>Online Quiz App</h1>
+        <button onclick="startQuiz()" class="btn">Start Quiz</button>
+    </div>
+
+    <!-- QUIZ SCREEN -->
+    <div id="quizScreen" class="hide">
+
+        <h2 id="question">Question</h2>
+
+        <div id="options">
+            <button class="option" onclick="selectAnswer(this)"></button>
+            <button class="option" onclick="selectAnswer(this)"></button>
+            <button class="option" onclick="selectAnswer(this)"></button>
+            <button class="option" onclick="selectAnswer(this)"></button>
+        </div>
+
+        <button onclick="nextQuestion()" class="btn">Next</button>
+    </div>
+
+    <!-- RESULT SCREEN -->
+    <div id="resultScreen" class="hide">
+        <h1>Quiz Completed 🎉</h1>
+        <h2 id="scoreText"></h2>
+        <button onclick="backHome()" class="btn">Back to Home</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
